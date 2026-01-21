@@ -1,4 +1,4 @@
-# 🎨 AdSnap Studio
+# 🎨 AI Snaps
 
 A powerful Streamlit app for generating professional product ads using Bria AI's advanced image generation and manipulation APIs.
 
@@ -17,8 +17,8 @@ A powerful Streamlit app for generating professional product ads using Bria AI's
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/adsnap-studio.git
-cd adsnap-studio
+git clone https://github.com/yourusername/ai-snaps.git
+cd ai-snap
 ```
 
 2. Install dependencies:
